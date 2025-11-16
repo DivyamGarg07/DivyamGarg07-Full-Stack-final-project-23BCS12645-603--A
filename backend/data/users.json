@@ -1,0 +1,7 @@
+[
+  { "id": 1, "username": "shubham", "password": "1234" },
+  { "id": 2, "username": "admin", "password": "admin123" },
+   { "id": 3, "username": "student", "password": "12345" },{
+    "id": 4, "username": "divyam", "password": "divyam@123"
+   }
+]
